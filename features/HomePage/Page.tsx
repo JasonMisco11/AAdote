@@ -9,10 +9,7 @@ import {
   CheckCircle, 
   Star,
   ChevronRight,
-  Facebook,
-  Instagram,
-  Twitter,
-  Linkedin,
+
   Briefcase,
   Maximize2,
   Minimize2
@@ -26,12 +23,6 @@ const profile = {
   image: "https://res.cloudinary.com/dm2jtckdc/image/upload/c_fill,g_face,q_auto,f_auto/v1765734428/format_elzc7z.webp",
   email: "abdote@yahoo.com", 
   phone: "+233 24 436 4050",
-  socials: {
-    linkedin: "#",
-    facebook: "#",
-    instagram: "#",
-    twitter: "#",
-  }
 };
 
 const links = [
@@ -254,15 +245,7 @@ END:VCARD`;
               </div>
             </div>
 
-            <div className="mb-10">
-              <h3 className="font-bold text-black text-lg mb-4">Social</h3>
-              <div className="flex gap-4 overflow-x-auto pb-4 -mx-6 px-6 scrollbar-hide">
-                <SocialBtn icon={<Linkedin size={22} />} href={profile.socials.linkedin} />
-                <SocialBtn icon={<Facebook size={22} />} href={profile.socials.facebook} />
-                <SocialBtn icon={<Twitter size={22} />} href={profile.socials.twitter} />
-                <SocialBtn icon={<Instagram size={22} />} href={profile.socials.instagram} />
-              </div>
-            </div>
+            
 
             <div className="relative">
               <div className="flex items-center justify-between mb-4 cursor-pointer group">
