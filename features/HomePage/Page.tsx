@@ -29,7 +29,7 @@ const links = [
   {
     title: "Unlimited Solutions Services",
     description: "Purchase & supply services. Sub-distributor for Colgate products in Tema & Ashiaman.",
-    image: "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?w=500&auto=format&fit=crop&q=60",
+    image: "https://res.cloudinary.com/dm2jtckdc/image/upload/v1766260233/73df5071-72aa-4209-ac56-b1aa653a17ab_helpod.jpg",
     url: "https://unlimited-kohl.vercel.app" 
   },
   {
